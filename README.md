@@ -66,6 +66,10 @@
 <br>
 <sub>ShadowBox repositories: <a href="https://github.com/alexandra-seredkina/ShadowBox-Backend">Backend ↗</a> · <a href="https://github.com/alexandra-seredkina/ShadowBox-Frontend">Frontend ↗</a></sub>
 
+<a href="https://github.com/alexandra-seredkina/GoWork-Backend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-gowork.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-gowork.svg"><img alt="GoWork — Multilingual hiring platform and security-hardened API" src="assets/dark/project-gowork.svg" width="100%"></picture></a>
+<br>
+<sub>GoWork repositories: <a href="https://github.com/alexandra-seredkina/GoWork-Backend">Backend ↗</a> · <a href="https://github.com/alexandra-seredkina/GoWork-Frontend">Frontend ↗</a></sub>
+
 <p><a href="https://personal-site-omega-six-53.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-site.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-site.svg"><img alt="Portfolio & Trilingual MDX Blog — Security-hardened web app" src="assets/dark/project-site.svg" width="49.2%"></picture></a>&#160;&#160;<a href="https://github.com/alexandra-seredkina/My-Own-TCP-IP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-tcpip.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-tcpip.svg"><img alt="My-Own-TCP-IP — User-space TCP/IP stack in Rust" src="assets/dark/project-tcpip.svg" width="49.2%"></picture></a></p>
 
 </div>
