@@ -12,7 +12,7 @@
     <g transform="translate(23.0,24.0) scale(0.7500)" fill="none" stroke="#ff3358" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
     <text x="62" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f7" letter-spacing="-0.3">4+ yrs</text>
     <text x="62" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#b9bfd3">Prod SWE &amp; AppSec</text>
-    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">DvG · MES &amp; DevSecOps</text>
+    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">Web · MES &amp; DevSecOps</text>
   </g>
   <g transform="translate(224, 2)">
     <rect x="0.5" y="0.5" width="207" height="97" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>

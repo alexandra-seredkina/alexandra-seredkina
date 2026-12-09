@@ -34,7 +34,7 @@
 
 **Senior Frontend & AppSec Engineer** — I ship production systems and break them before anyone else does.
 
-- **Production AppSec @ DvG Project** — built real-time WebSocket Pick-to-Light / MES software, then launched GitLab CI security gates (Semgrep, SCA, secrets), pre-release audits & infra hardening.
+- **Production AppSec & DevSecOps** — built real-time WebSocket Pick-to-Light / MES software, then launched GitLab CI security gates (Semgrep, SCA, secrets), pre-release audits & infra hardening.
 - **Web, API & WebSocket Pentesting** — authz/IDOR, broken access control, JWT & OAuth flows, and business-logic flaws.
 - **Dev-Native Security** — threat modeling, secure architecture & code reviews with pragmatic fixes engineers actually ship.
 - **Edge & App Hardening** — strict nonce-based CSP, security headers, rate limiting, and Nginx reverse-proxy isolation.
