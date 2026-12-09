@@ -27,8 +27,6 @@
 - **Dev-Native Security** — threat modeling, secure architecture & code reviews with pragmatic fixes engineers actually ship.
 - **Edge & App Hardening** — strict nonce-based CSP, security headers, rate limiting, and Nginx reverse-proxy isolation.
 
-`Tbilisi, Georgia (UTC+4) · remote-friendly`
-
 </td>
 <td width="305" valign="middle" align="center">
 
@@ -99,8 +97,6 @@
 <img src="assets/divider.svg" alt="" width="100%">
 
 <br>
-
-**Open to AppSec, Product Security & Pentest roles** · Remote (Tbilisi, UTC+4)
 
 <sub>
 <a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf">Download CV</a> ·
