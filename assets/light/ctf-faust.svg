@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 114" width="432" height="114" role="img" aria-label="FAUST CTF 2026 — Top 10% 47th / 502 teams">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="prog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="431" height="113" rx="12" fill="url(#bg)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="14" width="3.5" height="86" rx="1.75" fill="#e11d48"/>
+  <rect x="18.0" y="16.0" width="108.0" height="20.0" rx="10.0" fill="#fff1f4" stroke="#fecdd3" stroke-width="1"/><text x="72.0" y="29.3" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#be123c">ATTACK-DEFENSE</text>
+  <text x="412" y="29" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#047857">Write-up &#8599;</text>
+  <text x="18" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">FAUST CTF 2026</text>
+  <text x="412" y="57" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#047857">Top 10%</text>
+  <text x="18" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.6" fill="#656d76">Team OpSec · Live exploitation &amp; patching</text>
+  <text x="412" y="77" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#59636e">47th / 502 teams</text>
+  <rect x="18" y="94" width="394" height="4" rx="2" fill="#e2e8f0"/>
+  <rect x="18" y="94" width="356" height="4" rx="2" fill="url(#prog)"/>
+</svg>

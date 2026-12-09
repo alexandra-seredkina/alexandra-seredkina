@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 134" width="880" height="134" role="img" aria-label="ShadowBox — Zero-knowledge anonymous email service">
+  <defs>
+    <linearGradient id="sbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff5f8"/>
+      <stop offset="55%" stop-color="#fbfcfe"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="sbBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="133" rx="12" fill="url(#sbBg)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="16" width="3.5" height="102" rx="1.75" fill="url(#sbBar)"/>
+  <rect x="18" y="18" width="38" height="38" rx="10" fill="#fff1f4" stroke="#fecdd3" stroke-opacity="1" stroke-width="1"/>
+  <g transform="translate(27.5,27.5) scale(0.7917)" fill="none" stroke="#e11d48" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>
+  <text x="68" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#1f2328">ShadowBox</text>
+  <rect x="180.0" y="18.0" width="154.0" height="22.0" rx="11.0" fill="#fff1f4" stroke="#fecdd3" stroke-width="1"/><text x="257.0" y="32.5" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.0" font-weight="600" fill="#be123c">ZERO-KNOWLEDGE EMAIL</text>
+  <text x="860" y="33" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e11d48">View repo &#8599;</text>
+  <text x="68" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.0" fill="#59636e">Self-hosted anonymous email with per-site aliases and zero phone requirement.</text>
+  <text x="68" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#656d76">Postfix inbound &#8594; X25519 / XChaCha20-Poly1305 on arrival; Argon2id + WebCrypto browser keys (ciphertext-only server).</text>
+  <rect x="68.0" y="96.0" width="63.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="99.5" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">NestJS</text>
+  <rect x="138.0" y="96.0" width="70.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="173.0" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">Next.js</text>
+  <rect x="215.0" y="96.0" width="91.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="260.5" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">PostgreSQL</text>
+  <rect x="313.0" y="96.0" width="70.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="348.0" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">Postfix</text>
+  <rect x="390.0" y="96.0" width="84.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="432.0" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">libsodium</text>
+  <rect x="481.0" y="96.0" width="63.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="512.5" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">X25519</text>
+  <rect x="551.0" y="96.0" width="77.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="589.5" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">Argon2id</text>
+  <rect x="635.0" y="96.0" width="63.0" height="22.0" rx="6.0" fill="#eef1f7" stroke="#d4dae6" stroke-width="1"/><text x="666.5" y="110.7" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#1f2328">Docker</text>
+</svg>

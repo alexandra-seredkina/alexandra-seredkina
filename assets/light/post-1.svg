@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 84" width="880" height="84" role="img" aria-label="A minimal DevSecOps pipeline in GitLab CI: SAST, secrets and dependencies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="75" rx="11" fill="url(#bg)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="12" width="3.5" height="52" rx="1.75" fill="#059669"/>
+  <rect x="20.0" y="15.0" width="77.0" height="22.0" rx="6.0" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/><text x="58.5" y="29.4" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#047857">DEVSECOPS</text>
+  <text x="111.0" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="700" fill="#1f2328">A minimal DevSecOps pipeline in GitLab CI: SAST, secrets and dependencies</text>
+  <text x="20" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.4" fill="#656d76">Zero-friction Semgrep, secret detection &amp; SCA on every MR</text>
+  <text x="858" y="42" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#047857">Read &#8599;</text>
+</svg>
