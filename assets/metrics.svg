@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 102" width="880" height="102" role="img" aria-label="Key metrics: 4+ years production SWE and AppSec, PT1 Certified, Top 2% TryHackMe, Top 10% FAUST CTF">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161a29"/>
+      <stop offset="100%" stop-color="#121522"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0, 2)">
+    <rect x="0.5" y="0.5" width="207" height="97" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>
+    <rect x="16" y="1" width="52" height="2" rx="1" fill="#ff3358" opacity="0.85"/>
+    <rect x="14" y="15" width="36" height="36" rx="9" fill="#2a1421" stroke="#ff3358" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(23.0,24.0) scale(0.7500)" fill="none" stroke="#ff3358" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+    <text x="62" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f7" letter-spacing="-0.3">4+ yrs</text>
+    <text x="62" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#b9bfd3">Prod SWE &amp; AppSec</text>
+    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">DvG · MES &amp; DevSecOps</text>
+  </g>
+  <g transform="translate(224, 2)">
+    <rect x="0.5" y="0.5" width="207" height="97" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>
+    <rect x="16" y="1" width="52" height="2" rx="1" fill="#3ddc97" opacity="0.85"/>
+    <rect x="14" y="15" width="36" height="36" rx="9" fill="#122625" stroke="#3ddc97" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(23.0,24.0) scale(0.7500)" fill="none" stroke="#3ddc97" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g>
+    <text x="62" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f7" letter-spacing="-0.3">PT1</text>
+    <text x="62" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#b9bfd3">TryHackMe Certified</text>
+    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">Practical Pentester · 05/2026</text>
+  </g>
+  <g transform="translate(448, 2)">
+    <rect x="0.5" y="0.5" width="207" height="97" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>
+    <rect x="16" y="1" width="52" height="2" rx="1" fill="#a35bff" opacity="0.85"/>
+    <rect x="14" y="15" width="36" height="36" rx="9" fill="#201734" stroke="#a35bff" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(23.0,24.0) scale(0.7500)" fill="none" stroke="#a35bff" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></g>
+    <text x="62" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f7" letter-spacing="-0.3">Top 2%</text>
+    <text x="62" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#b9bfd3">TryHackMe Global</text>
+    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">220+ labs · 211d peak streak</text>
+  </g>
+  <g transform="translate(672, 2)">
+    <rect x="0.5" y="0.5" width="207" height="97" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>
+    <rect x="16" y="1" width="52" height="2" rx="1" fill="#ff3358" opacity="0.85"/>
+    <rect x="14" y="15" width="36" height="36" rx="9" fill="#2a1421" stroke="#ff3358" stroke-opacity="0.28" stroke-width="1"/>
+    <g transform="translate(23.0,24.0) scale(0.7500)" fill="none" stroke="#ff3358" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></g>
+    <text x="62" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#eef0f7" letter-spacing="-0.3">Top 10%</text>
+    <text x="62" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#b9bfd3">FAUST CTF 2026</text>
+    <text x="15" y="79" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8d93a8">47th / 502 · Attack-Defense</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 154" width="432" height="154" role="img" aria-label="My-Own-TCP-IP — User-space TCP/IP stack in Rust">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161a29"/>
+      <stop offset="100%" stop-color="#121522"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="431" height="153" rx="12" fill="url(#cardBg)" stroke="#262b40" stroke-width="1"/>
+  <rect x="18" y="1" width="76" height="2.5" rx="1.25" fill="#3ddc97"/>
+  <rect x="20" y="18" width="34" height="34" rx="9" fill="#122625" stroke="#3ddc97" stroke-opacity="0.32" stroke-width="1"/>
+  <g transform="translate(28.5,26.5) scale(0.7083)" fill="none" stroke="#3ddc97" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></g>
+  <text x="66" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#eef0f7">My-Own-TCP-IP</text>
+  <text x="66" y="49" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#3ddc97">USER-SPACE NETWORKING</text>
+  <text x="412" y="33" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#3ddc97">&#8599;</text>
+  <text x="20" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9bfd3">User-space TCP/IP stack written in Rust on top of</text>
+  <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#b9bfd3">Linux TUN — packet-layer code &amp; engineering diary.</text>
+  <rect x="20.0" y="116.0" width="48.0" height="22.0" rx="6.0" fill="#1b1f32" stroke="#2f3652" stroke-width="1"/><text x="44.0" y="130.6" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="500" fill="#eef0f7">Rust</text>
+  <rect x="74.5" y="116.0" width="55.0" height="22.0" rx="6.0" fill="#1b1f32" stroke="#2f3652" stroke-width="1"/><text x="102.0" y="130.6" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="500" fill="#eef0f7">Linux</text>
+  <rect x="136.0" y="116.0" width="103.0" height="22.0" rx="6.0" fill="#1b1f32" stroke="#2f3652" stroke-width="1"/><text x="187.5" y="130.6" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="500" fill="#eef0f7">/dev/net/tun</text>
+  <rect x="245.5" y="116.0" width="62.0" height="22.0" rx="6.0" fill="#1b1f32" stroke="#2f3652" stroke-width="1"/><text x="276.5" y="130.6" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="500" fill="#eef0f7">TCP/IP</text>
+</svg>

@@ -1,112 +1,115 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/alexandra-seredkina/alexandra-seredkina/main/assets/banner.jpg" alt="Aleksandra Seredkina — Application Security Engineer" width="100%">
+<img src="assets/banner.jpg" alt="Aleksandra Seredkina — Application Security Engineer" width="100%">
+
+<br>
+
+<a href="https://personal-site-omega-six-53.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-141724?style=for-the-badge&logo=vercel&logoColor=ff3358" alt="Portfolio"></a>&#160;<a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-ff3358?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download CV PDF"></a>&#160;<a href="https://www.linkedin.com/in/alexandra-seredkina/"><img src="https://img.shields.io/badge/LinkedIn-141724?style=for-the-badge&logo=linkedin&logoColor=a35bff" alt="LinkedIn"></a>&#160;<a href="https://tryhackme.com/p/Meowness"><img src="https://img.shields.io/badge/TryHackMe-Top_2%25-141724?style=for-the-badge&logo=tryhackme&logoColor=3ddc97" alt="TryHackMe Top 2%"></a>&#160;<a href="https://t.me/meownesss"><img src="https://img.shields.io/badge/Telegram-141724?style=for-the-badge&logo=telegram&logoColor=ff3358" alt="Telegram"></a>&#160;<a href="mailto:itsec.seredkina@gmail.com"><img src="https://img.shields.io/badge/Email-141724?style=for-the-badge&logo=gmail&logoColor=a35bff" alt="Email"></a>
 
 <br><br>
 
-<a href="https://personal-site-omega-six-53.vercel.app/"><img src="https://img.shields.io/badge/Website-personal--site-141724?style=for-the-badge&logo=vercel&logoColor=ff3358" alt="Website"></a>
-<a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-ff3358?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
-<a href="https://www.linkedin.com/in/alexandra-seredkina/"><img src="https://img.shields.io/badge/LinkedIn-Profile-141724?style=for-the-badge&logo=linkedin&logoColor=a35bff" alt="LinkedIn"></a>
-<a href="https://tryhackme.com/p/Meowness"><img src="https://img.shields.io/badge/TryHackMe-Top_2%25-141724?style=for-the-badge&logo=tryhackme&logoColor=3ddc97" alt="TryHackMe Top 2%"></a>
-<a href="https://t.me/meownesss"><img src="https://img.shields.io/badge/Telegram-@meownesss-141724?style=for-the-badge&logo=telegram&logoColor=ff3358" alt="Telegram"></a>
-<a href="mailto:itsec.seredkina@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-141724?style=for-the-badge&logo=gmail&logoColor=a35bff" alt="Email"></a>
+<img src="assets/metrics.svg" alt="4+ yrs Production SWE & AppSec · PT1 TryHackMe Certified · Top 2% TryHackMe (220+ labs) · Top 10% FAUST CTF (47/502)" width="100%">
 
 </div>
 
----
+<br>
 
-### `// about`
+<img src="assets/header-about.svg" alt="// about" width="100%">
 
 <table>
 <tr>
 <td valign="middle">
 
-**4+ years** of building production software — now I break it so it stays unbroken.  
-I understand the code and the architecture, not just the exploits.
+**Senior Frontend & AppSec Engineer** — I ship production systems and break them before anyone else does.
 
-- **Web & API pentesting** — OWASP Top 10, IDOR, broken authentication & access control, JWT/OAuth, business logic bugs
-- **Secure code review & threat modeling** — architecture reviews, secure-by-design guidance, developer coaching
-- **DevSecOps** — GitLab CI/CD & GitHub Actions pipelines: Semgrep SAST, CodeQL, SCA, secret detection on every MR
-- **Hardening** — strict CSP, rate limiting, security headers, Nginx, UFW, SSH policies, 2FA & access audits
+- **Production AppSec @ DvG Project** — built real-time WebSocket Pick-to-Light / MES software, then launched GitLab CI security gates (Semgrep, SCA, secrets), pre-release audits & infra hardening.
+- **Web, API & WebSocket Pentesting** — authz/IDOR, broken access control, JWT & OAuth flows, and business-logic flaws.
+- **Dev-Native Security** — threat modeling, secure architecture & code reviews with pragmatic fixes engineers actually ship.
+- **Edge & App Hardening** — strict nonce-based CSP, security headers, rate limiting, and Nginx reverse-proxy isolation.
 
-`Tbilisi, Georgia · remote-friendly`
+`Tbilisi, Georgia (UTC+4) · remote-friendly`
 
 </td>
-<td width="220" valign="middle" align="center">
+<td width="305" valign="middle" align="center">
 
-<img src="https://raw.githubusercontent.com/alexandra-seredkina/alexandra-seredkina/main/assets/about.png" alt="Aleksandra Seredkina" width="205">
+<img src="assets/about.png" alt="Aleksandra Seredkina" width="288">
 
 </td>
 </tr>
 </table>
 
----
+<br>
 
-### `// projects`
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[ShadowBox](https://github.com/alexandra-seredkina/ShadowBox-Backend)**<br>[Backend](https://github.com/alexandra-seredkina/ShadowBox-Backend) · [Frontend](https://github.com/alexandra-seredkina/ShadowBox-Frontend) | Self-hosted anonymous email service with per-site aliases and zero phone requirement. Messages are encrypted on arrival so the server holds only ciphertext; keys stay in the browser. | `NestJS` `Next.js` `PostgreSQL` `Docker` `Nginx` `libsodium` |
-| **[Personal site & blog](https://personal-site-omega-six-53.vercel.app/)** | Portfolio and trilingual MDX blog built as a security exercise: strict nonce-based CSP, zero cookies, zero third-party scripts, automated a11y checks, Gitleaks + Semgrep + CodeQL in CI. | `Next.js` `TypeScript` `Strict CSP` `Playwright` |
-| **[My-Own-TCP-IP](https://github.com/alexandra-seredkina/My-Own-TCP-IP)** | User-space TCP/IP stack written in Rust on top of `/dev/net/tun` to explore networking from the packet layer up, documented as a step-by-step engineering diary. | `Rust` `Linux` `TUN` `Networking` |
-
----
-
-### `// ctf & certifications`
-
-**Certifications**
-- **[PT1 — Penetration Tester](https://assets.tryhackme.com/certification-certificate/69f5a30b47ac3c1ea4c5a76b.pdf)** · TryHackMe *(05/2026)*
-- **[Web Fundamentals](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-QR2EWBCKM4.pdf)** & **[Jr Penetration Tester](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-45EFJZY1GU.pdf)** · TryHackMe
-
-**Recent CTFs**
-- **FAUST CTF 2026** *(Attack-Defense)* — Team OpSec · **47th / 502** (Top 10%)
-- **AvitoTech CTF 2026 · HoneyBadger** — 30h marathon · Web/API, Linux, Forensics *(certified)*
-- **Alfa CTF 2026** — Security League · **Top 20% of 513** teams
-- **T-CTF 2025** — Security League · **119th / 977** *(played solo)*
+<img src="assets/header-projects.svg" alt="// projects" width="100%">
 
 <div align="center">
-<table>
-<tr>
-<td valign="middle" align="center">
-<a href="https://tryhackme.com/p/Meowness"><img src="https://tryhackme-badges.s3.amazonaws.com/Meowness.png" alt="TryHackMe profile badge" height="115"></a>
-</td>
-<td valign="middle" align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alexandra-seredkina&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0d1117&amp;title_color=ff3358&amp;text_color=eef0f7" alt="Top languages">
-</td>
-</tr>
-</table>
+
+<a href="https://github.com/alexandra-seredkina/ShadowBox-Backend"><img src="assets/project-shadowbox.svg" alt="ShadowBox — Zero-knowledge anonymous email service" width="100%"></a>
+<br>
+<sub>ShadowBox repositories: <a href="https://github.com/alexandra-seredkina/ShadowBox-Backend">Backend ↗</a> · <a href="https://github.com/alexandra-seredkina/ShadowBox-Frontend">Frontend ↗</a></sub>
+
+<p><a href="https://personal-site-omega-six-53.vercel.app/"><img src="assets/project-site.svg" alt="Portfolio & Trilingual MDX Blog — Security-hardened web app" width="49.2%"></a>&#160;&#160;<a href="https://github.com/alexandra-seredkina/My-Own-TCP-IP"><img src="assets/project-tcpip.svg" alt="My-Own-TCP-IP — User-space TCP/IP stack in Rust" width="49.2%"></a></p>
+
 </div>
 
----
+<br>
 
-### `// writing`
-
-- **[A minimal DevSecOps pipeline in GitLab CI: SAST, secrets and dependencies](https://personal-site-omega-six-53.vercel.app/blog/devsecops-gitlab-pipeline)** — rolling out Semgrep, secret detection, and dependency audits on every MR without slowing the team down
-- **[A strict, nonce-based CSP in Next.js — how this site does it](https://personal-site-omega-six-53.vercel.app/blog/strict-csp-nextjs)** — enforcing real script isolation with zero third-party trackers
-- **[FAUST CTF 2026: one NULL that leaked every spaceship's flag](https://personal-site-omega-six-53.vercel.app/blog/faust-ctf-2026-imc)** — attack-defense write-up from FAUST CTF
-
----
-
-### `// stack`
-
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **Application Security** | `OWASP Top 10` · `Burp Suite` · `Semgrep` · `CodeQL` · `Gitleaks` · `JWT & OAuth` · `Postman` |
-| **Offensive & Crypto** | `Kali Linux` · `Metasploit` · `Wireshark` · `Nmap` · `Active Directory` · `libsodium` · `Argon2id` · `X25519` · `XChaCha20-Poly1305` · `WebCrypto` |
-| **DevSecOps & Infra** | `GitLab CI/CD` · `GitHub Actions` · `Docker` · `Nginx` · `Postfix` · `Linux` · `Bash` · `Let's Encrypt` |
-| **Engineering** | `TypeScript` · `React` · `Next.js` · `NestJS` · `Node.js` · `PostgreSQL` · `Prisma` · `Python` · `Rust` |
-| **Testing & Quality** | `Playwright` · `Vitest` · `axe` · `Biome` · `ESLint` · `oxlint` |
-
----
+<img src="assets/header-certs.svg" alt="// certifications" width="100%">
 
 <div align="center">
 
+<p><a href="https://assets.tryhackme.com/certification-certificate/69f5a30b47ac3c1ea4c5a76b.pdf"><img src="assets/cert-pt1.svg" alt="PT1 — Penetration Tester (TryHackMe, 05/2026)" width="32.4%"></a>&#160;&#160;<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-45EFJZY1GU.pdf"><img src="assets/cert-jrpt.svg" alt="Jr Penetration Tester (TryHackMe)" width="32.4%"></a>&#160;&#160;<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-QR2EWBCKM4.pdf"><img src="assets/cert-webfund.svg" alt="Web Fundamentals (TryHackMe)" width="32.4%"></a></p>
+
+</div>
+
+<br>
+
+<img src="assets/header-ctf.svg" alt="// ctf" width="100%">
+
+<div align="center">
+
+<p><a href="https://personal-site-omega-six-53.vercel.app/blog/faust-ctf-2026-imc"><img src="assets/ctf-faust.svg" alt="FAUST CTF 2026 — Top 10% (47th / 502, Attack-Defense)" width="49.2%"></a>&#160;&#160;<img src="assets/ctf-alfa.svg" alt="Alfa CTF 2026 — Top 20% of 513 teams" width="49.2%"></p>
+
+<p><img src="assets/ctf-tctf.svg" alt="T-CTF 2025 — 119th / 977 solo" width="49.2%">&#160;&#160;<img src="assets/ctf-avitotech.svg" alt="AvitoTech CTF 2026 — HoneyBadger 30h Marathon Certified" width="49.2%"></p>
+
+<p><a href="https://tryhackme.com/p/Meowness"><img src="https://tryhackme-badges.s3.amazonaws.com/Meowness.png" alt="TryHackMe live profile badge" width="41.2%"></a>&#160;&#160;<a href="https://tryhackme.com/p/Meowness"><img src="assets/thm-summary.svg" alt="TryHackMe highlights: 211d+ peak streak, PT1 hands-on exam, Web API and Active Directory focus" width="57.2%"></a></p>
+
+</div>
+
+<br>
+
+<img src="assets/header-writing.svg" alt="// writing" width="100%">
+
+<div align="center">
+
+<p><a href="https://personal-site-omega-six-53.vercel.app/blog/devsecops-gitlab-pipeline"><img src="assets/post-1.svg" alt="A minimal DevSecOps pipeline in GitLab CI: SAST, secrets and dependencies" width="100%"></a><br><a href="https://personal-site-omega-six-53.vercel.app/blog/strict-csp-nextjs"><img src="assets/post-2.svg" alt="A strict, nonce-based CSP in Next.js — how this site does it" width="100%"></a><br><a href="https://personal-site-omega-six-53.vercel.app/blog/faust-ctf-2026-imc"><img src="assets/post-3.svg" alt="FAUST CTF 2026: one NULL that leaked every spaceship's flag" width="100%"></a></p>
+
+</div>
+
+<br>
+
+<img src="assets/header-stack.svg" alt="// stack" width="100%">
+
+<div align="center">
+
+<img src="assets/stack.svg" alt="Technical Stack: AppSec & Offensive, Applied Crypto & Protocols, DevSecOps & Infra, Engineering" width="100%">
+
+<br><br>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<br>
+
+**Open to AppSec, Product Security & Pentest roles** · Remote (Tbilisi, UTC+4)
+
 <sub>
+<a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf">Download CV</a> ·
+<a href="https://www.linkedin.com/in/alexandra-seredkina/">LinkedIn</a> ·
+<a href="https://t.me/meownesss">Telegram</a> ·
+<a href="mailto:itsec.seredkina@gmail.com">itsec.seredkina@gmail.com</a> ·
 <a href="https://personal-site-omega-six-53.vercel.app/">Website</a> ·
 <a href="https://personal-site-omega-six-53.vercel.app/blog">Blog</a> ·
-<a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf">CV</a> ·
-<a href="https://personal-site-omega-six-53.vercel.app/.well-known/security.txt">security.txt</a> ·
-<a href="mailto:itsec.seredkina@gmail.com">itsec.seredkina@gmail.com</a>
+<a href="https://personal-site-omega-six-53.vercel.app/.well-known/security.txt">security.txt</a>
 </sub>
 
 </div>
