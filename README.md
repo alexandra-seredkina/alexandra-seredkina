@@ -70,7 +70,7 @@
 <br>
 <sub>GoWork repositories: <a href="https://github.com/alexandra-seredkina/GoWork-Backend">Backend ↗</a> · <a href="https://github.com/alexandra-seredkina/GoWork-Frontend">Frontend ↗</a></sub>
 
-<p><a href="https://personal-site-omega-six-53.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-site.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-site.svg"><img alt="Portfolio & Trilingual MDX Blog — Security-hardened web app" src="assets/dark/project-site.svg" width="49.2%"></picture></a>&#160;&#160;<a href="https://github.com/alexandra-seredkina/My-Own-TCP-IP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-tcpip.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-tcpip.svg"><img alt="My-Own-TCP-IP — User-space TCP/IP stack in Rust" src="assets/dark/project-tcpip.svg" width="49.2%"></picture></a></p>
+<p><a href="https://seredkina.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-site.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-site.svg"><img alt="Portfolio & Trilingual MDX Blog — Security-hardened web app" src="assets/dark/project-site.svg" width="49.2%"></picture></a>&#160;&#160;<a href="https://github.com/alexandra-seredkina/My-Own-TCP-IP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-tcpip.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/project-tcpip.svg"><img alt="My-Own-TCP-IP — User-space TCP/IP stack in Rust" src="assets/dark/project-tcpip.svg" width="49.2%"></picture></a></p>
 
 </div>
 
@@ -98,7 +98,7 @@
 
 <div align="center">
 
-<p><a href="https://personal-site-omega-six-53.vercel.app/blog/faust-ctf-2026-imc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-faust.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-faust.svg"><img alt="FAUST CTF 2026 — Top 10% (47th / 502, Attack-Defense)" src="assets/dark/ctf-faust.svg" width="49.2%"></picture></a>&#160;&#160;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-alfa.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-alfa.svg"><img alt="Alfa CTF 2026 — Top 20% of 513 teams" src="assets/dark/ctf-alfa.svg" width="49.2%"></picture></p>
+<p><a href="https://seredkina.dev/#ctf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-faust.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-faust.svg"><img alt="FAUST CTF 2026 — Top 10% (47th / 502, Attack-Defense)" src="assets/dark/ctf-faust.svg" width="49.2%"></picture></a>&#160;&#160;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-alfa.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-alfa.svg"><img alt="Alfa CTF 2026 — Top 20% of 513 teams" src="assets/dark/ctf-alfa.svg" width="49.2%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-tctf.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-tctf.svg"><img alt="T-CTF 2025 — 119th / 977 solo" src="assets/dark/ctf-tctf.svg" width="49.2%"></picture>&#160;&#160;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ctf-avitotech.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/ctf-avitotech.svg"><img alt="AvitoTech CTF 2026 — HoneyBadger 30h Marathon Certified" src="assets/dark/ctf-avitotech.svg" width="49.2%"></picture></p>
 
@@ -116,7 +116,7 @@
 
 <div align="center">
 
-<p><a href="https://personal-site-omega-six-53.vercel.app/blog/devsecops-gitlab-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/post-1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/post-1.svg"><img alt="A minimal DevSecOps pipeline in GitLab CI: SAST, secrets and dependencies" src="assets/dark/post-1.svg" width="100%"></picture></a><br><a href="https://personal-site-omega-six-53.vercel.app/blog/strict-csp-nextjs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/post-2.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/post-2.svg"><img alt="A strict, nonce-based CSP in Next.js — how this site does it" src="assets/dark/post-2.svg" width="100%"></picture></a><br><a href="https://personal-site-omega-six-53.vercel.app/blog/faust-ctf-2026-imc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/post-3.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/post-3.svg"><img alt="FAUST CTF 2026: one NULL that leaked every spaceship's flag" src="assets/dark/post-3.svg" width="100%"></picture></a></p>
+<p><a href="https://seredkina.dev/blog/artex-ai-breach-wave"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/post-artex.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/post-artex.svg"><img alt="ARTEX. The AI breach wave you're not ready for" src="assets/dark/post-artex.svg" width="100%"></picture></a></p>
 
 </div>
 
@@ -147,13 +147,13 @@
 <br>
 
 <sub>
-<a href="https://personal-site-omega-six-53.vercel.app/cv/Aleksandra_Seredkina_CV.pdf">Download CV</a> ·
+<a href="https://seredkina.dev/cv/Aleksandra_Seredkina_CV.pdf">Download CV</a> ·
 <a href="https://www.linkedin.com/in/alexandra-seredkina/">LinkedIn</a> ·
 <a href="https://t.me/meownesss">Telegram</a> ·
 <a href="mailto:itsec.seredkina@gmail.com">itsec.seredkina@gmail.com</a> ·
-<a href="https://personal-site-omega-six-53.vercel.app/">Website</a> ·
-<a href="https://personal-site-omega-six-53.vercel.app/blog">Blog</a> ·
-<a href="https://personal-site-omega-six-53.vercel.app/.well-known/security.txt">security.txt</a>
+<a href="https://seredkina.dev/">Website</a> ·
+<a href="https://seredkina.dev/blog">Blog</a> ·
+<a href="https://seredkina.dev/.well-known/security.txt">security.txt</a>
 </sub>
 
 </div>
