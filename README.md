@@ -118,6 +118,8 @@
 
 <p><a href="https://seredkina.dev/blog/artex-ai-breach-wave"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/post-artex.svg"><source media="(prefers-color-scheme: light)" srcset="assets/light/post-artex.svg"><img alt="ARTEX. The AI breach wave you're not ready for" src="assets/dark/post-artex.svg" width="100%"></picture></a></p>
 
+<p><a href="https://seredkina.dev/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/All_Posts-141724?style=for-the-badge&logo=rss&logoColor=ff3358"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/All_Posts-eef1f7?style=for-the-badge&logo=rss&logoColor=e11d48"><img alt="All Blog Posts" src="https://img.shields.io/badge/All_Posts-141724?style=for-the-badge&logo=rss&logoColor=ff3358"></picture></a>&#160;<a href="https://medium.com/@itsec.seredkina"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Medium-141724?style=for-the-badge&logo=medium&logoColor=white"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Medium-eef1f7?style=for-the-badge&logo=medium&logoColor=111827"><img alt="Medium" src="https://img.shields.io/badge/Medium-141724?style=for-the-badge&logo=medium&logoColor=white"></picture></a>&#160;<a href="https://dev.to/meowness"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Dev.to-141724?style=for-the-badge&logo=devdotto&logoColor=a35bff"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Dev.to-eef1f7?style=for-the-badge&logo=devdotto&logoColor=7c3aed"><img alt="Dev.to" src="https://img.shields.io/badge/Dev.to-141724?style=for-the-badge&logo=devdotto&logoColor=a35bff"></picture></a>&#160;<a href="https://habr.com/ru/users/meowness_itsec/articles/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Habr-141724?style=for-the-badge&logo=habr&logoColor=3ddc97"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Habr-eef1f7?style=for-the-badge&logo=habr&logoColor=047857"><img alt="Habr" src="https://img.shields.io/badge/Habr-141724?style=for-the-badge&logo=habr&logoColor=3ddc97"></picture></a></p>
+
 </div>
 
 <br>
@@ -153,6 +155,9 @@
 <a href="mailto:itsec.seredkina@gmail.com">itsec.seredkina@gmail.com</a> ·
 <a href="https://seredkina.dev/">Website</a> ·
 <a href="https://seredkina.dev/blog">Blog</a> ·
+<a href="https://medium.com/@itsec.seredkina">Medium</a> ·
+<a href="https://dev.to/meowness">Dev.to</a> ·
+<a href="https://habr.com/ru/users/meowness_itsec/articles/">Habr</a> ·
 <a href="https://seredkina.dev/.well-known/security.txt">security.txt</a>
 </sub>
 
